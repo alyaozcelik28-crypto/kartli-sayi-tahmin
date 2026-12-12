@@ -1,4 +1,23 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 1–63 Kartlı Sayı Tahmin Oyunu
+
+Bu proje, **Next.js** ve **Tailwind CSS** kullanılarak geliştirilmiş interaktif bir **1 ile 63 arasındaki sayıları tahmin etme** oyunudur.
+
+## Projenin Amacı
+
+Oyuncunun aklından tuttuğu **1 ile 63** arasındaki bir sayıyı, ikilik (binary) sayı sisteminin mantığına dayanan **6 farklı kart** üzerinden yöneltilen sorularla adım adım bulmayı amaçlar. Kullanıcı her kartta tuttuğu sayının bulunup bulunmadığını işaretler ve kartların ağırlıkları (`1, 2, 4, 8, 16, 32`) toplanarak tutulan sayı hesaplanır.
+
+## Özellikler
+
+- **1–63 Aralığı Desteği:** 6 ikilik basamak kartıyla 1'den 63'e kadar tüm tam sayıları tahmin etme.
+- **İlerleme Takibi:** Cevaplanan kartları gösteren ilerleme göstergesi.
+- **Tekrar Oynama:** Oyunu sıfırlayıp yeni bir sayıyla yeniden başlama imkanı.
+- **Modern Arayüz:** Next.js ve Tailwind CSS ile hazırlanmış sade ve duyarlı tasarım.
+
+## Yerel Ortamda Çalıştırma
+
+1. Bağımlılıkları yükleyin:
+   ```bash
+   npm install This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
 
